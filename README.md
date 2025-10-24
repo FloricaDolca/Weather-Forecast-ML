@@ -11,7 +11,7 @@ The dataset used in this project originates from [Kaggle](https://www.kaggle.com
 It contains hourly weather data with 24 features, including:
 - `maxtempC`, `mintempC`, `cloudcover`, `humidity`, `tempC`, `sunHour`, `HeatIndexC`, `precipMM`, `pressure`, and `windspeedKmph`.
 
-✅ For reproducibility, the dataset is also included in this repository under: data/weather.csv.
+✅ For reproducibility, the dataset is also included in this repository under: **data/weather.csv**.
 
 ---
 
