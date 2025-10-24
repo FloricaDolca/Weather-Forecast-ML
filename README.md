@@ -8,7 +8,6 @@ Several **machine learning regression models** are compared to determine which p
 
 ## 📊 Dataset
 The dataset used in this project originates from [Kaggle](https://www.kaggle.com/code/cardata/kanpur-weather-forecasting).
-
 It contains hourly weather data with 24 features, including:
 - `maxtempC`, `mintempC`, `cloudcover`, `humidity`, `tempC`, `sunHour`, `HeatIndexC`, `precipMM`, `pressure`, and `windspeedKmph`.
 
@@ -70,7 +69,7 @@ To install all dependencies, run:
 ```bash
 pip install -r requirements.txt
 ```
-The requirements.txt file contains the following main packages:
+The **requirements.txt** file contains the following main packages:
 - Python 3.x  
 - NumPy, Pandas (data manipulation)  
 - Matplotlib, Seaborn (data visualization)  
@@ -95,9 +94,10 @@ jupyter notebook notebooks/Weather_Forecasting.ipynb
 ```
 ## 📚 Results & Conclusion
 
-Random Forest and Decision Tree models achieved the best accuracy (R² ≈ 0.99).
-Linear Regression and SGD Regressor underperformed due to their linear nature.
-The models can be further improved by including time-based features or deep learning architectures for temporal forecasting.
+- **Random Forest** and **Decision Tree** models achieved the best accuracy **(R² ≈ 0.99)**.
+- **Linear Regression** and **SGD Regressor** underperformed due to their linear nature.
+- The models can be further improved by including time-based features or deep learning architectures for temporal forecasting.
+
 
 
 
